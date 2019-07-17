@@ -1,1 +1,1 @@
-Welcome to the deepke wiki!
+中文关系抽取简介
