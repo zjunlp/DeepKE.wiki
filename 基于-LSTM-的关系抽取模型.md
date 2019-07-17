@@ -5,7 +5,7 @@
 使用方法：
 
 ```bash
-python main.py --model pcnn
+python main.py --model lstm
 ```
 
 参考文献
