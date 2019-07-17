@@ -6,7 +6,7 @@
 
 使用方法：
 
-```python
+```bash
 python main.py --model cnn
 ```
 
