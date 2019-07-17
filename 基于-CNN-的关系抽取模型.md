@@ -10,5 +10,11 @@
 python main.py --model cnn
 ```
 
+参考文献：
+
+- Zeng, D., Liu, K., Lai, S., Zhou, G., Zhao, J.: Relation classification
+via convolutional deep neural network. In: COLING. pp. 2335–2344.
+ACL (2014)
+
 
  
