@@ -2,4 +2,13 @@
 
 模型首先通过预训练的 embedding 将句子中的词转化为词向量;随后，用句子中的实体词及其上下文表征词级别的特征，同时，通过 CNN 网络抽取句子级别的特征; 结合这两部分特征生成最终的特征向量表示。最后，将特征向量输入一个全连接的神经网络层对句子所表述的关系进行分类。
 
+![CNN](https://github.com/zjunlp/deepke/blob/pytorch_dev/images/CNN.png)
+
+使用方法：
+
+```python
+python main.py --model cnn
+```
+
+
  
