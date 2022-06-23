@@ -1,6 +1,6 @@
 BERT 的问世证明了语言预训练模型对下游的nlp任务有很大的提升，可以帮助提升关系抽取的效果。简单的使用BERT 语言预训练模型方式，将句子输入到BERT后，得到的结果输入到全连接层即可做关系抽取任务。实验结果表明可以取得相当不错的效果。
 
-![BERT](https://github.com/zjunlp/deepke/blob/master/images/Bert.png)
+![BERT](https://github.com/zjunlp/DeepKE/blob/main/pics/Bert.png)
 
 使用方法：
 
