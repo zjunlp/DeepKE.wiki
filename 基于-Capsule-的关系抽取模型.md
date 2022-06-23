@@ -1,6 +1,6 @@
 模型首先通过预训练的 embedding 将句子中的词转化为词向量；随后使用 BiLSTM 网络得到粗粒度的句子特征表示，再将所得结果输入到胶囊网络，首先构建出 primary capsule，经由动态路由的方法得到与分类结果相匹配的输出胶囊。胶囊的模长代表分类结果的概率大小。
 
-![Capsule](https://github.com/zjunlp/deepke/blob/master/images/Capsule.png)
+![Capsule](https://github.com/zjunlp/DeepKE/blob/main/pics/Capsule.png)
 
 使用方法：
 
